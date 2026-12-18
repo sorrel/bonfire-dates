@@ -15,3 +15,17 @@ date = 2026-04-17
 source = "society"
 url = "https://www.buxtedbonfiresociety.co.uk/event-details/buxted-bonfire-society-badge-night"
 checked = 2026-11-16
+
+[[confirmed]]
+society = "hastings"
+date = 2027-10-16
+source = "society"
+url = "https://www.hbbs.info/home"
+checked = 2026-12-18
+
+[[confirmed]]
+society = "buxted"
+date = 2027-09-25
+source = "society"
+url = "https://www.buxtedbonfiresociety.co.uk/event-list"
+checked = 2026-12-18

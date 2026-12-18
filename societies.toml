@@ -17,7 +17,7 @@ badge_confidence = 10  # few badge nights are fixed far ahead
 name = "Chiddingly badge night"
 kind = "badge"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Gun Brewery, Gun Hill, East Sussex"
 of = "chiddingly"
 start = "18:00"
@@ -32,7 +32,7 @@ kind = "night"
 status = "active"
 place = "Uckfield, East Sussex"
 links = { website = "https://uckfieldcarnival.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 9, weekday = "sat", nth = 1 }
 note = "Uckfield Bonfire & Carnival Society: the season's opening night"
 
@@ -40,7 +40,7 @@ note = "Uckfield Bonfire & Carnival Society: the season's opening night"
 name = "Uckfield Bonfire Carols"
 kind = "other"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Belmont Road, Uckfield"
 emoji = "🎄"
 start = "14:00"
@@ -57,7 +57,7 @@ name = "Crowborough"
 kind = "night"
 status = "active"
 place = "Crowborough, East Sussex"
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 9, weekday = "sat", nth = 2 }
 note = "Crowborough Bonfire & Carnival Society; the 5 November fireworks in the town are the council's, not the society's"
 
@@ -67,7 +67,7 @@ kind = "night"
 status = "active"
 place = "Fletching, East Sussex"
 links = { website = "https://sites.google.com/view/fletchingbonfiresociety/home" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 9, weekday = "sat", nth = 2, guess = true }
 known = [
   { date = 2026-09-12, source = "guide", url = "https://www.thebestof.co.uk/local/eastbourne/pevensey/community-hub/blog/view/east-sussex-bonfire-processions--dates-and-locations/", checked = 2026-11-15, note = "its website may give Sunday 13 September" },
@@ -79,7 +79,7 @@ kind = "night"
 status = "active"
 place = "Mayfield, East Sussex"
 links = { website = "https://mayfieldbonfire.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 9, weekday = "sat", nth = 3 }
 note = "Wikipedia's 'nearest Saturday to 24 September' does not fit 2026"
 
@@ -89,7 +89,7 @@ kind = "night"
 status = "active"
 place = "Buxted, East Sussex"
 links = { website = "https://buxtedbonfiresociety.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 9, weekday = "sat", nth = -1, source = "society", url = "https://buxtedbonfiresociety.co.uk", checked = 2026-11-15, note = "always the last Saturday of September" }
 known = [
   { date = 2026-09-26, source = "guide", url = "https://www.thebestof.co.uk/local/eastbourne/pevensey/community-hub/blog/view/east-sussex-bonfire-processions--dates-and-locations/", checked = 2026-11-15 },
@@ -100,7 +100,7 @@ name = "Burgess Hill"
 kind = "night"
 status = "active"
 place = "Burgess Hill, West Sussex"
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 9, weekday = "sat", nth = -1 }
 
 [eastbourne]
@@ -109,7 +109,7 @@ kind = "night"
 status = "active"
 place = "Eastbourne, East Sussex"
 links = { website = "https://www.eastbournebonfiresociety.com" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = 1 }
 
 [northiam]
@@ -118,7 +118,7 @@ kind = "night"
 status = "active"
 place = "Northiam, East Sussex"
 links = { website = "https://www.northiambonfiresociety.org.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = 1 }
 known = [
   { date = 2026-10-03, source = "society", url = "https://www.northiambonfiresociety.org.uk/other-sussex-bonfire-events", checked = 2026-11-15 },
@@ -129,14 +129,14 @@ name = "Rotherfield & Mark Cross"
 kind = "night"
 status = "active"
 place = "Rotherfield, East Sussex"
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = 1 }
 
 [lewes-fancy-dress]
 name = "Lewes bonfire fancy dress"
 kind = "other"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Lewes Town Hall, Lewes"
 emoji = "🎭"
 rule = { month = 10, weekday = "fri", nth = 2 }
@@ -147,14 +147,14 @@ kind = "night"
 status = "active"
 place = "Heathfield, East Sussex"
 links = { website = "https://heathfieldbonfiresociety.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = 2 }
 
 [nevill-badge]
 name = "Nevill badge night"
 kind = "badge"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Lewes, East Sussex"
 of = "nevill"
 rule = { month = 10, weekday = "sun", nth = 2, guess = true }
@@ -169,7 +169,7 @@ status = "active"
 place = "Hastings, East Sussex"
 start = "17:30"
 links = { website = "https://www.hbbs.info" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = 3 }
 note = "held in Hastings Week, which marks the Battle of Hastings"
 
@@ -178,7 +178,7 @@ name = "Hailsham"
 kind = "night"
 status = "active"
 place = "Hailsham, East Sussex"
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = 3, guess = true }
 known = [
   { date = 2026-10-17, source = "guides", url = "https://www.thebestof.co.uk/local/eastbourne/pevensey/community-hub/blog/view/east-sussex-bonfire-processions--dates-and-locations/", checked = 2026-11-15 },
@@ -190,7 +190,7 @@ kind = "night"
 status = "active"
 place = "Seaford, East Sussex"
 links = { website = "https://www.seafordbonfiresociety.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = 3, guess = true }
 known = [
   { date = 2026-10-17, source = "guide", checked = 2026-11-15 },
@@ -201,7 +201,7 @@ name = "East Grinstead"
 kind = "night"
 status = "active"
 place = "East Grinstead, West Sussex"
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = 3, guess = true }
 known = [
   { date = 2026-10-17, source = "guide", checked = 2026-11-15 },
@@ -211,7 +211,7 @@ known = [
 name = "Firle badge night"
 kind = "badge"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "The Ram Inn, Firle, East Sussex"
 of = "firle"
 start = "19:00"
@@ -225,7 +225,7 @@ known = [
 name = "Ninfield badge night"
 kind = "badge"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Ninfield, East Sussex"
 of = "ninfield"
 rule = { anchor = "ninfield", weekday = "wed", direction = "before" }
@@ -239,7 +239,7 @@ kind = "night"
 status = "active"
 place = "Firle, East Sussex"
 links = { website = "https://www.firlebonfire.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { anchor = "newick", weeks = -1 }
 note = "not 'the last Saturday of October': the two first differ in 2032"
 
@@ -249,7 +249,7 @@ kind = "night"
 status = "active"
 place = "Littlehampton, West Sussex"
 links = { website = "https://littlehamptonbonfiresociety.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = 4, guess = true }
 
 [ninfield]
@@ -258,7 +258,7 @@ kind = "night"
 status = "active"
 place = "Ninfield, East Sussex"
 links = { website = "https://www.ninfieldbonfire.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = 4, guess = true }
 known = [
   { date = 2026-10-24, source = "guide", url = "https://www.northiambonfiresociety.org.uk/other-sussex-bonfire-events", checked = 2026-11-15 },
@@ -270,7 +270,7 @@ kind = "night"
 status = "active"
 place = "Lewes, East Sussex"
 links = { website = "https://njbs.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { anchor = "nov5", weekday = "sat", direction = "before", weeks = -1, guess = true }
 note = "Nevill Juvenile Bonfire Society; its night is earlier than 5 November. One old guide says about two Saturdays before"
 
@@ -280,7 +280,7 @@ kind = "night"
 status = "active"
 place = "Isfield, East Sussex"
 links = { website = "https://isfieldhorstedbonfire.com" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "fri", nth = -1, note = "always a Friday; fits 2024 to 2026, when Friday before Newick missed 2024" }
 
 [newick]
@@ -289,7 +289,7 @@ kind = "night"
 status = "active"
 place = "Newick, East Sussex"
 links = { website = "https://newickbonfire.com" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { anchor = "nov5", weekday = "sat", direction = "before" }
 
 [ewhurst-staplecross]
@@ -298,7 +298,7 @@ kind = "night"
 status = "active"
 place = "Staplecross, East Sussex"
 links = { website = "https://esbs.org.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 10, weekday = "sat", nth = -1 }
 known = [
   { date = 2026-10-31, source = "guides", url = "https://www.northiambonfiresociety.org.uk/other-sussex-bonfire-events", checked = 2026-11-15 },
@@ -308,7 +308,7 @@ known = [
 name = "Lewes badge night"
 kind = "badge"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Lewes, East Sussex"
 of = "lewes"
 rate_on_evidence = true
@@ -319,7 +319,7 @@ name = "Lewes"
 kind = "night"
 status = "active"
 place = "Lewes, East Sussex"
-searched = 2026-11-16
+searched = 2026-12-18
 confidence = 100
 why = "fixed by tradition"
 rule = { month = 11, day = 5, sunday = "sat-before" }
@@ -331,7 +331,7 @@ kind = "night"
 status = "active"
 place = "Battle, East Sussex"
 links = { website = "https://www.battelbonfire.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { anchor = "nov5", weekday = "sat", direction = "after" }
 note = "Battel Bonfire Boyes"
 
@@ -340,7 +340,7 @@ name = "Chailey"
 kind = "night"
 status = "active"
 place = "Chailey, East Sussex"
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { anchor = "nov5", weekday = "sat", direction = "after", guess = true }
 known = [
   { date = 2026-11-07, source = "guide", url = "https://www.thebestof.co.uk/local/eastbourne/pevensey/community-hub/blog/view/east-sussex-bonfire-processions--dates-and-locations/", checked = 2026-11-15 },
@@ -351,7 +351,7 @@ name = "Hawkhurst Gang"
 kind = "night"
 status = "active"
 place = "Hawkhurst, Kent"
-searched = 2026-11-16
+searched = 2026-12-18
 note = "a Friday in 2026; one website wrongly listed it as dissolved in 2024"
 
 [east-hoathly]
@@ -359,7 +359,7 @@ name = "East Hoathly & Halland"
 kind = "night"
 status = "active"
 place = "East Hoathly, East Sussex"
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { anchor = "remembrance-sunday", weekday = "sat", direction = "before", source = "wiki", url = "https://en.wikipedia.org/wiki/Sussex_Bonfire_Societies", checked = 2026-11-15, note = "the day before Remembrance Sunday" }
 
 [rye]
@@ -368,7 +368,7 @@ kind = "night"
 status = "active"
 place = "Rye, East Sussex"
 links = { website = "https://www.ryebonfire.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { anchor = "battle", weeks = 1 }
 
 [south-heighton]
@@ -377,14 +377,14 @@ kind = "night"
 status = "active"
 place = "South Heighton, East Sussex"
 links = { website = "https://southheighton.org/bonfire-society-homepage" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 11, weekday = "sat", nth = 2, source = "society", url = "https://southheighton.org/bonfire-society-homepage", checked = 2026-11-15, guess = true, note = "the second Saturday in November, by its own site; still doubtful" }
 
 [glynde-membership]
 name = "Glynde, Beddingham & Firle membership night"
 kind = "badge"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Glynde Social Club, Glynde"
 of = "glynde-parade"
 start = "19:00"
@@ -397,7 +397,7 @@ known = [
 name = "Glynde, Beddingham & Firle Memorial Parade"
 kind = "other"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Glynde Social Club, Glynde"
 emoji = "🕯️"
 start = "19:30"
@@ -414,7 +414,7 @@ kind = "night"
 status = "active"
 place = "Barcombe, East Sussex"
 links = { website = "https://barcombebonfire.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 11, weekday = "sat", nth = 3 }
 note = "'a week after Rye' fits 2025 and 2026 but not 2024; both rules give 20 November 2027"
 
@@ -424,7 +424,7 @@ kind = "night"
 status = "active"
 place = "Robertsbridge, East Sussex"
 links = { website = "https://robertsbridgebonfiresociety.com" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 11, weekday = "sat", nth = 3, guess = true }
 known = [
   { date = 2026-11-21, source = "guides", url = "https://www.visit1066country.com/whats-on/festivals/bonfires-and-fireworks", checked = 2026-11-15 },
@@ -436,7 +436,7 @@ kind = "night"
 status = "active"
 place = "Chiddingly, East Sussex"
 links = { website = "https://www.chiddinglybonfire.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 rule = { month = 11, weekday = "sat", nth = 4, source = "wiki", url = "https://en.wikipedia.org/wiki/Sussex_Bonfire_Societies", checked = 2026-11-15 }
 
 [cowbeech]
@@ -462,7 +462,7 @@ name = "Lindfield"
 kind = "night"
 status = "active"
 links = { website = "https://lindfieldbonfiresociety.co.uk" }
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Lindfield, West Sussex"
 confidence = 95
 why = "fixed by tradition"
@@ -490,7 +490,7 @@ place = "Shoreham-by-Sea, West Sussex"
 name = "Vines Cross"
 kind = "night"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Vines Cross, East Sussex"
 
 [whatlington]
@@ -516,7 +516,7 @@ note = "a ticketed fireworks display, not a society night"
 name = "Buxted badge night"
 kind = "badge"
 status = "active"
-searched = 2026-11-16
+searched = 2026-12-18
 place = "Buxted Football Club, Buxted, East Sussex"
 of = "buxted"
 start = "19:00"
