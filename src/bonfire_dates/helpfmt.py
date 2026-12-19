@@ -6,6 +6,8 @@ can be styled freely; Click's echo drops the styling when piped.
 """
 import click
 
+from .spacing import spaced_output
+
 # The order a season is worked in, not the alphabet.
 SECTIONS = [
     ("See the season", ["diary", "predict", "todo", "list"]),
@@ -53,6 +55,11 @@ class Command(click.Command):
 class Group(click.Group):
     context_class = Context
     command_class = Command
+
+    def main(self, *args, **kwargs):
+        """Run the command with a blank line before and after its output (see spacing.py)."""
+        with spaced_output():
+            return super().main(*args, **kwargs)
 
     def format_commands(self, ctx: click.Context, formatter: click.HelpFormatter) -> None:
         col = max(len(n) for n in self.commands)  # one column for every section
