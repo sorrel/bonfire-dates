@@ -30,6 +30,9 @@ Design: `docs/superpowers/specs/2026-11-15-bonfire-dates-design.md`.
   before planning; if the read fails it trusts `state.json` and says so.
 - Tests never touch the network or the real calendar (`FakeCalendar`, or
   `MacCalendar` with a stand-in command). Check behaviour with `--dry-run`.
+- While developing, run the quick core, `uv run pytest -m "not slow"`. A test
+  taking a second or more carries `@pytest.mark.slow`; run the full suite before
+  a pull request (CI and `uvup-all.sh` always do).
 
 ## Conventions
 
