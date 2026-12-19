@@ -4,6 +4,7 @@
 # ~/Library/LaunchAgents, never in the repository. Output goes to
 # data/refresh.log (gitignored). Remove with: tools/install-refresh.sh --remove
 set -eu
+echo; trap echo EXIT  # a blank line before and after everything printed
 label=bonfire-dates.refresh
 plist="$HOME/Library/LaunchAgents/$label.plist"
 root=$(cd "$(dirname "$0")/.." && pwd)
