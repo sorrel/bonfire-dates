@@ -29,3 +29,52 @@ date = 2027-09-25
 source = "society"
 url = "https://www.buxtedbonfiresociety.co.uk/event-list"
 checked = 2026-12-18
+
+[[confirmed]]
+society = "rotherfield"
+date = 2027-10-02
+source = "society"
+url = "https://www.rotherfieldandmarkcrossbonfiresociety.com/all-events"
+checked = 2026-12-30
+
+[[confirmed]]
+society = "uckfield"
+date = 2027-09-04
+source = "society"
+url = "https://uckfieldcarnival.co.uk"
+checked = 2026-12-30
+
+[[confirmed]]
+society = "crowborough"
+date = 2027-09-11
+source = "society"
+url = "https://crowboroughbonfiresociety.co.uk/events/"
+checked = 2026-12-30
+
+[[confirmed]]
+society = "newick"
+date = 2027-10-30
+source = "society"
+url = "https://newickbonfire.com/diary-dates/"
+checked = 2026-12-30
+
+[[confirmed]]
+society = "south-heighton"
+date = 2026-11-14
+source = "society"
+url = "https://southheighton.org/events/"
+checked = 2026-12-30
+
+[[confirmed]]
+society = "nevill"
+date = 2026-10-17
+source = "guides"
+url = "https://www.lewesgo.co.uk/bonfire.html"
+checked = 2026-12-30
+
+[[confirmed]]
+society = "lindfield"
+date = 2026-11-05
+source = "guide"
+url = "https://www.bonfire.org.uk/events/lindfield-2026-bonfire/"
+checked = 2026-12-30
